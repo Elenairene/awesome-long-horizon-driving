@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" role="img" aria-labelledby="hero-t hero-d" font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+<title id="hero-t">Three difficulties of long-horizon planning</title>
+<desc id="hero-d">A car in the left lane must turn right further ahead. Predictions grow uncertain with distance, successive replans must agree, and the lane change must happen early to reach the destination. A short-sighted plan goes straight and misses the turn.</desc>
+<rect width="600" height="500" fill="#e9f0e5"/>
+<path d="M240 520V-20M310 135H620" fill="none"/>
+<rect x="170" y="-10" width="140" height="520" fill="#fbfcf8"/><rect x="300" y="100" width="310" height="70" fill="#fbfcf8"/>
+<path d="M170 -10V510M310 -10V100M310 170V510M310 100H610M310 170H610" stroke="#b9ccb8" stroke-width="3" fill="none"/>
+<path d="M240 -10V510" stroke="#c3d3c1" stroke-width="3" stroke-dasharray="14 12" fill="none"/>
+<path d="M205 345V30" stroke="#a9563c" stroke-width="3" stroke-dasharray="4 7" fill="none"/>
+<path d="M196 21l18 18M214 21l-18 18" stroke="#a9563c" stroke-width="4"/>
+<g fill="#8db877" fill-opacity=".26" stroke="#6f9a60" stroke-opacity=".55"><ellipse cx="275" cy="250" rx="13" ry="17"/><ellipse cx="277" cy="196" rx="20" ry="25"/><ellipse cx="305" cy="148" rx="34" ry="29"/><ellipse cx="385" cy="135" rx="46" ry="32"/></g>
+<g fill="none" stroke="#3f6f9c" stroke-width="2.5" stroke-opacity=".75"><path d="M205 425C205 380 195 372 214 318"/><path d="M207 396C210 360 232 345 236 296"/><path d="M225 347C244 318 262 322 266 268"/></g>
+<path d="M205 440 C205 370 205 385 222 350 C245 305 275 325 275 270 L275 215 C275 160 295 135 345 135 L548 135" fill="none" stroke="#2f6b45" stroke-width="5" stroke-dasharray="11 8"/>
+<rect x="190" y="432" width="30" height="50" rx="8" fill="#243d2e"/><rect x="195" y="441" width="20" height="11" rx="3" fill="#dbe9d7"/>
+<path d="M548 135V92l30 11-30 12" fill="#b9e366" stroke="#243d2e" stroke-width="2.5"/><circle cx="548" cy="135" r="6" fill="#243d2e"/>
+<text x="24" y="62" font-size="14" font-weight="700" fill="#8f4730">Short-sighted:</text><text x="24" y="81" font-size="14" fill="#8f4730">misses the turn</text><path d="M128 66L190 40" stroke="#a9563c" stroke-width="1.5" fill="none"/>
+<text x="162" y="462" text-anchor="end" font-size="14" fill="#4d6253">Ego car</text>
+<path d="M410 173L420 204" stroke="#6f9a60" stroke-width="1.5"/><circle cx="346" cy="226" r="13" fill="#243d2e"/><text x="346" y="231" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text><text x="368" y="232" font-size="17" font-weight="700" fill="#17251f">Look further ahead</text><text x="368" y="255" font-size="14" fill="#4d6253">Uncertainty grows</text><text x="368" y="274" font-size="14" fill="#4d6253">with distance</text>
+<path d="M262 320L333 342" stroke="#3f6f9c" stroke-width="1.5"/><circle cx="346" cy="342" r="13" fill="#243d2e"/><text x="346" y="347" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text><text x="368" y="348" font-size="17" font-weight="700" fill="#17251f">Stay consistent</text><text x="368" y="371" font-size="14" fill="#4d6253">Successive replans</text><text x="368" y="390" font-size="14" fill="#4d6253">should agree</text>
+<circle cx="346" cy="40" r="13" fill="#243d2e"/><text x="346" y="45" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text><text x="368" y="46" font-size="17" font-weight="700" fill="#17251f">Reach the destination</text><text x="368" y="69" font-size="14" fill="#4d6253">Change lane early to turn</text>
+</svg>

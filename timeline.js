@@ -1,0 +1,14 @@
+/* Selective milestones; year means first public preprint or source year, not adoption or invention. */
+window.MILESTONES = [
+ {year:'2016',type:'Industry research',title:'DAVE-2 (NVIDIA): steering from camera images',text:'An end-to-end network maps camera input to steering. This is background, not a route-level navigation result.',url:'https://arxiv.org/abs/1604.07316'},
+ {year:'2017',type:'Academic research',title:'Conditional Imitation Learning: driving by command',text:'The policy uses high-level commands to distinguish actions at intersections.',url:'https://arxiv.org/abs/1710.02410'},
+ {year:'2018',type:'Industry research',title:'ChauffeurNet (Waymo): imitation with route input',text:'Combines structured inputs including routes with synthesized difficult examples. A research paper, not proof of product deployment.',url:'https://arxiv.org/abs/1812.03079'},
+ {year:'2019',type:'Academic research',title:'Learning by Cheating: privileged teacher, camera student',text:'A teacher with privileged information trains a sensor-based driving student in simulated urban navigation.',url:'https://arxiv.org/abs/1912.12294'},
+ {year:'2021',type:'Benchmark',title:'nuPlan: closed-loop planning benchmark',text:'A planning benchmark brings logged routes and simulated rollouts to evaluation; reactive and non-reactive setups differ.',url:'https://arxiv.org/abs/2106.11810'},
+ {year:'2022',type:'Academic research',title:'UniAD: planning-oriented end-to-end driving',text:'Unifies driving tasks around planning; this milestone is broader than long-route navigation.',url:'https://arxiv.org/abs/2212.10156'},
+ {year:'2023',type:'Industry research',title:'GAIA-1 (Wayve): generative driving world model',text:'Studies controllable generation of driving scenes, a distinct capability from executing a route.',url:'https://arxiv.org/abs/2309.17080'},
+ {year:'2024',type:'Benchmark',title:'NAVSIM: non-reactive evaluation at scale',text:'Scales planning evaluation on logged scenes using simulation-based metrics, without interactive rollout.',url:'https://doi.org/10.52202/079017-0902'},
+ {year:'2024',type:'Industry research',title:'EMMA (Waymo): multimodal end-to-end driving model',text:'A multimodal large language model for driving tasks and planning; it does not disclose the deployed Driver architecture.',url:'https://arxiv.org/abs/2410.23262'},
+ {year:'2026',type:'Benchmark',title:'Odyssey: long-horizon benchmark with explicit routes',text:'Evaluates navigation with explicit SD routes and 100-second reconstructed scenarios.',url:'https://arxiv.org/abs/2610.06469'},
+ {year:'2026',type:'Academic research',title:'NaviDrive: preparing maneuvers along a route',text:'Connects route-conditioned intent, specialized planning and counterfactual navigation data.',url:'https://arxiv.org/abs/2612.07032'}
+];

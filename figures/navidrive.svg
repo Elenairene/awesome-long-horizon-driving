@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+<title id="t">NaviDrive: route-guided maneuver selection</title><desc id="d">An editorial schematic of camera and route input informing an intent guide, expert planner, safety check, and future trajectory.</desc>
+<rect width="760" height="330" fill="#f1f3eb"/><g font-family="Arial,sans-serif" fill="#26372d"><text x="30" y="38" font-size="12" font-weight="bold" letter-spacing="1.7">ROUTE-CONDITIONED PLANNING</text><text x="30" y="62" font-size="13" fill="#687970">Conceptual diagram · not the authors’ figure</text>
+<rect x="30" y="96" width="132" height="80" fill="#fff" stroke="#c8d4c7"/><text x="48" y="127" font-size="14" font-weight="bold">Observations</text><text x="48" y="149" font-size="12" fill="#687970">cameras + route</text>
+<path d="M162 136H194" stroke="#8a9e8d" stroke-width="2"/><path d="M187 131l7 5-7 5" fill="none" stroke="#8a9e8d" stroke-width="2"/>
+<rect x="195" y="96" width="132" height="80" fill="#dbe9d7" stroke="#b9ceb5"/><text x="211" y="127" font-size="14" font-weight="bold">Intent guide</text><text x="211" y="149" font-size="12" fill="#596e5d">maneuver choice</text>
+<path d="M327 136h32" stroke="#8a9e8d" stroke-width="2"/><path d="M352 131l7 5-7 5" fill="none" stroke="#8a9e8d" stroke-width="2"/>
+<rect x="360" y="96" width="148" height="80" fill="#fff" stroke="#c8d4c7"/><text x="376" y="127" font-size="14" font-weight="bold">Expert planner</text><text x="376" y="149" font-size="12" fill="#687970">candidate paths</text>
+<path d="M508 136h32" stroke="#8a9e8d" stroke-width="2"/><path d="M533 131l7 5-7 5" fill="none" stroke="#8a9e8d" stroke-width="2"/>
+<rect x="541" y="96" width="170" height="80" fill="#fff" stroke="#c8d4c7"/><text x="557" y="127" font-size="14" font-weight="bold">Safety guardrail</text><text x="557" y="149" font-size="12" fill="#687970">select valid path</text>
+<path d="M30 243h680" stroke="#c8d4c7"/><text x="30" y="269" font-size="12" fill="#596e5d">Key idea: prepare for the route before choosing the local trajectory.</text></g></svg>

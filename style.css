@@ -94,3 +94,7 @@
 
 .hero-art{height:auto;background:#e9f0e5}.hero-art svg{display:block;width:100%;height:auto}
 .problem .levels h3 .num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#243d2e;color:#fff;font-size:12px;margin-right:9px;vertical-align:2px}
+
+.hero h1{font-size:clamp(46px,5.6vw,76px);line-height:1.04;letter-spacing:-.035em}
+.brand{letter-spacing:.01em}
+@media(max-width:560px){.brand{white-space:normal;font-size:13px}}

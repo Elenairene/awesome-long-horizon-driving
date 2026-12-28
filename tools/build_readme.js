@@ -14,6 +14,11 @@ A curated list of **long-horizon planning for autonomous driving**: end-to-end d
 
 **Website:** https://elenairene.github.io/awesome-long-horizon-driving/
 
+<p>
+  <a href="https://elenairene.github.io/awesome-long-horizon-driving/"><img src="https://img.shields.io/badge/Live%20site-Open%20the%20research%20atlas-315f49?style=for-the-badge" alt="Open the interactive site"></a>
+  <a href="https://github.com/Elenairene/awesome-long-horizon-driving"><img src="https://img.shields.io/github/stars/Elenairene/awesome-long-horizon-driving?style=for-the-badge&label=Star" alt="Star on GitHub"></a>
+</p>
+
 <img src="figures/hero.svg" alt="Three difficulties of long-horizon planning: stay consistent, look further ahead, reach the destination." width="600">
 
 ## Contents
